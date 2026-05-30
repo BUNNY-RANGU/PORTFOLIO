@@ -1,22 +1,39 @@
-# Portfolio
+<div align="center">
 
-Personal portfolio website for Rangu Suchandra, focused on AI projects, agent systems, and startup-style product work.
+# Rangu Suchandra Portfolio
+
+Static portfolio website showcasing AI projects, agent systems, product experiments, and startup-focused builds.
+
+[![Static Site](https://img.shields.io/badge/site-static-blue)](#run-locally)
+[![Deploy](https://img.shields.io/badge/deploy-Vercel%20%7C%20Netlify-black)](#deployment)
+[![Owner](https://img.shields.io/badge/portfolio-Rangu%20Suchandra-green)](https://github.com/BUNNY-RANGU)
+
+</div>
 
 ## Overview
 
-This repository contains a static portfolio build with bundled assets, project images, and an `index.html` entry point.
+This repository contains a built portfolio site with bundled assets and project media. It is designed to present work across AI agents, automation, health technology, commerce, education, and productivity tools.
+
+## Highlights
+
+- Personal profile and project showcase
+- Static deployment-ready build
+- Project images and visual cards
+- Fast loading single-page portfolio
+- Easy hosting on Vercel, Netlify, or GitHub Pages
 
 ## Project Structure
 
 ```text
-assets/   Bundled JavaScript and CSS
-images/   Portfolio and project images
-index.html
+PORTFOLIO/
+  assets/      Bundled JavaScript and CSS
+  images/      Profile and project visuals
+  index.html   Static entry point
 ```
 
 ## Run Locally
 
-Open `index.html` directly in a browser, or serve the folder with a static server:
+Open `index.html` directly in a browser, or serve it with a static server:
 
 ```bash
 npx serve .
@@ -24,10 +41,14 @@ npx serve .
 
 ## Deployment
 
-This can be deployed on static hosting providers such as Vercel, Netlify, or GitHub Pages.
+This project can be deployed as a static site.
 
-For Vercel, use the repository as a static site and set the output/root directory to the repository root.
+For Vercel:
+
+- Framework preset: Other
+- Build command: none
+- Output directory: repository root
 
 ## Author
 
-Rangu Suchandra
+Built by [Rangu Suchandra](https://github.com/BUNNY-RANGU).
